@@ -1,0 +1,191 @@
+/* ======================
+  Table of Contents
+=========================
+1. Left Section
+2. Right Section ==> Animation
+3. icons like tweeter, github, linkedin
+
+*/
+section.hero .icon-globe {
+  color: red;
+  font-size: 30px;
+}
+
+
+section.hero {
+  margin-top: 3rem;
+}
+
+/*====================
+ 1. Left Section
+ ====================== */
+section.hero .parent-avatar.flex {
+  align-items: end;
+  gap: 0.6rem;
+  min-height: 88px;
+}
+
+section.hero .left-section {
+  flex-grow: 1;
+}
+
+section.hero .avatar {
+  width: 88px;
+  height: 88px;
+  border: 1px solid silver;
+  padding: 1px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 48px gray inset;
+  margin-right: 16px;
+}
+
+section.hero .icon-verified {
+  color: var(--blue);
+  font-size: 1.1rem;
+  margin-bottom: 1.3rem;
+}
+
+section.hero h1.title {
+  font-size: 1.63rem;
+  line-height: 3.3rem;
+  margin: 24px 0;
+  color: var(--title);
+}
+
+section.hero p.sub-title {
+  color: var(--subtitle);
+  font-size: 0.9rem;
+  line-height: 1.65rem;
+  margin-bottom: 32px;
+}
+
+section.hero .all-icons {
+  font-size: 1.3rem;
+  gap: 1.5rem;
+  color: var(--subtitle);
+
+}
+
+section.hero .all-icons .icon:hover {
+  font-size: 1.4rem;
+  transition: all 0.3s;
+  cursor: pointer;
+  color: var(--icon-hover)
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*=============================
+ 2. Right Section ==> Animation
+ =============================== */
+
+section.hero .animation {
+
+  width: 110%;
+  /* translate: 100px 55px; */
+  translate: 10px 55px;
+
+
+}
+
+/* 
+
+*/
+
+section.hero [class^="icon-"],
+[class*=" icon-"] {
+  margin-bottom: 15px;
+
+}
+
+.all-icons .icon.icon-twitter:hover {
+  color: var(--blue) !important
+}
+
+.all-icons .icon.icon-linkedin:hover {
+  color: rgb(61, 61, 181) !important
+}
+
+.all-icons .icon.icon-github:hover {
+  color: rgba(76, 68, 68, 0.279) !important
+}
+
+.all-icons .icon.icon-instagram:hover {
+  color: gray !important
+}
+
+
+
+
+
+@media (max-width: 1000px) {
+  section.hero .animation {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  footer.flex ul {
+    gap: 0.50rem;
+    flex-direction: column;
+  }
+
+  section.hero .all-icons {
+    justify-content: center;
+    gap: 0.75rem;
+  }
+
+  section.hero h1.title {
+    font-size: 0.75rem;
+    line-height: 1.3rem;
+  }
+
+  footer.flex p {
+    text-align: center;
+  }
+
+}
+@media (max-width: 300px) {
+  section.hero h1.title {
+    font-size: 0.65rem;
+    line-height: 1.3rem;
+  }
+}
+
+@media (max-width: 160px) {
+  section.hero .all-icons {
+    justify-content: center;
+    gap: 0.50rem;
+    font-size: 1rem;
+   
+  }
+
+
+
+
+  section.hero .parent-avatar.flex {
+    gap: 0.0rem
+  }
+
+
+  header button.mode {
+
+    height: 1.5rem;
+  }
+
+  section.hero h1.title {
+    font-size: 0.49rem;
+    line-height: 1.3rem;
+  }
+}

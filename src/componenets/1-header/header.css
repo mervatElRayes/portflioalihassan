@@ -1,0 +1,363 @@
+/* ======================
+  Table of Contents
+=========================
+1. Header Design
+2. Button & Icons
+3. Modal == Pop up 
+4. Organize Button Languages
+5. Orgnize Avatar inti Header ==>> Baby
+6. Responsive Design (media query)
+*/
+/*====================
+ 1. Header Design
+ ====================== */
+
+
+
+
+
+
+
+
+
+
+
+.homePag {
+  border: 1px solid green;
+}
+
+.homePag a {
+  color: gray;
+}
+
+
+header.flex {
+  justify-content: space-between;
+  padding: 0 2.4rem;
+  margin-top: 1.2rem;
+  color: #FFF;
+}
+
+header.flex nav {
+  background-color: var(--bgHeader);
+  padding: 0.77rem 1.6rem;
+  border-radius: 55px;
+  box-shadow: 1px 1px 22.5px rgb(96, 95, 95);
+}
+
+header ul.flex {
+  gap: 16px;
+}
+
+header ul li a {
+  color: var(--title);
+  opacity: 0.9;
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+header ul li a:hover {
+  color: var(--blue);
+  opacity: 1;
+  font-size: 0.9rem;
+
+}
+
+header button {
+  font-size: 1.2rem;
+}
+
+header button.menu {
+  display: none;
+}
+
+/*======================
+2.  IconButton
+========================= */
+header .icon-sun {
+  color: rgb(255, 165, 0);
+}
+
+
+header .langBtn,
+header .icon-menu,
+header button.mode {
+  background-color: var(--bgHeader);
+  justify-content: center;
+  text-align: center;
+  height: 2.4rem;
+  width: 2.4rem;
+  border-radius: 50%;
+  border: 1px solid rgba(244, 165, 96, 0.249);
+  color: var(--subtitle);
+  transition: 0.2s;
+  box-shadow: 1px 1px 20px rgb(112, 112, 112);
+}
+
+header .Avatar img:hover,
+header .icon-menu:hover,
+header .langBtn:hover,
+header button.mode:hover {
+  color: var(--title);
+  border: 2px solid rgb(244, 165, 96);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+header .icon-close {
+  font-size: 1.5rem;
+  color: var(--subtitle);
+  transition: 0.3s;
+}
+
+header .icon-close:hover {
+  font-size: 1.7rem;
+  color: crimson;
+  transform: rotate(180deg);
+}
+
+/*========================
+  3.  Modal === pop up 
+  =========================*/
+header .fixed {
+  position: fixed;
+  inset: 0;
+  background-color: rgb(40, 40, 48, 0.91);
+  z-index: 15;
+  border: 2px solid yellow !important;
+
+}
+
+
+
+
+
+header .fixed ul.modal {
+  animation: mymove 5s 1;
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2rem;
+  border-radius: 1rem;
+  padding: 1rem 2rem;
+  background-color: var(--secondary);
+
+}
+
+@keyframes mymove {
+  0% {
+    transform: scale(0);
+  }
+
+  50% {
+    transform: scale(1);
+  }
+
+  100% {
+    transform: scale(.75);
+  }
+}
+
+header .fixed ul.modal li {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.77rem;
+  padding-top: 0.5rem;
+  color: var(--subtitle)
+}
+
+header .fixed ul.modal li:first-child {
+  text-align: right;
+  border: none;
+  padding-bottom: 0;
+  padding-top: 0.2rem;
+
+}
+
+header .fixed ul.modal li:last-child {
+  border: none;
+}
+
+header .fixed ul.modal li a {
+  font-size: 1rem;
+}
+
+
+
+
+/*============================
+  4. Organize Button Languages
+  ============================*/
+
+
+header .langBtn {
+  width: 3.3rem;
+  height: 3.3rem;
+  border-radius: 50%;
+  justify-content: flex-start;
+
+}
+
+
+header #dropdownMenuButton1 {
+  font-size: 1.5rem !important;
+  color: var(--subtitle) !important;
+  margin-top: 10px;
+}
+
+header .langBtn .icon-globe1 {
+  color: var(--subtitle);
+  font-size: 27px !important;
+  margin-left: 3px !important;
+  margin-right: 4px;
+}
+
+header #dropdown-menu {
+
+  color: var(--subtitle);
+  margin-top: 10px !important;
+  height: 4rem;
+  --bs-dropdown-min-width: 4rem !important;
+  background-color: var(--secondary);
+  box-shadow: 1px 1px 20px rgb(112, 112, 112);
+}
+
+header #dropdown-menu li {
+  background-color: var(--secondary);
+  color: var(--subtitle);
+  box-shadow: 1px 1px 20px rgb(112, 112, 112);
+}
+
+header #dropdown-menu li,
+header #dropdown-menu li button {
+
+  width: 76% !important;
+  margin: -3px -3px 0px 3px;
+  background-color: var(--secondary);
+  color: var(--subtitle);
+  box-shadow: 1px 1px 20px rgb(112, 112, 112);
+
+}
+
+header #dropdown-menu li {
+  padding: 5px 4px;
+  text-align: right;
+  margin: 1px;
+}
+
+header #dropdown-itemlang {
+  color: var(--subtitle);
+  border: 1px solid gray;
+  --bs-dropdown-min-width: 2.5rem !important;
+  font-size: 0.67rem;
+  padding: 0 5px;
+  border: none;
+  background-color: transparent !important;
+
+
+}
+
+header #dropdown-menu .lanLi {
+
+  width: 97% !important;
+  margin: -3px -4px -12px 3px !important
+}
+
+header #dropdown-menu .dropdown-item:hover {
+
+  --bs-dropdown-min-width: 2rem !important;
+
+
+
+}
+
+
+
+/*================================
+   5. Orgnize Avatar inti Header ==>> Baby
+   ============================== */
+
+header .avatar {
+  border: 1px solid transparent;
+  border-radius: 50%;
+  width: 2.6rem;
+  height: 2.6rem;
+}
+
+header .avatar img {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+
+}
+
+
+
+/*================================
+   6. Responsive Design (media query)
+   ============================== */
+
+
+@media (max-width: 1000px) {
+  header.flex {
+    padding: 0;
+  }
+
+  @media (max-width: 700px) {
+    header.flex {
+      padding: 0;
+    }
+
+    header.flex nav {
+      display: none;
+    }
+
+    header button.menu {
+      display: block;
+    }
+
+    header .avatar {
+      display: none;
+    }
+
+  }
+
+  @media (max-width: 300px) {
+    header.flex {
+      padding: 0 .1rem !important;
+      align-items: baseline !important;
+    }
+
+    header .fixed ul.modal {
+
+      width: 95%;
+      margin-left: 3px;
+    }
+  }
+
+
+  @media (max-width: 160px) {
+    header.flex {
+      padding: 0rem !important;
+    }
+
+    .container {
+      --container-padding: 0px !important;
+      padding: 0 var(--container-padding);
+    }
+
+
+    header .icon-menu,
+    header button.mode {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+  }

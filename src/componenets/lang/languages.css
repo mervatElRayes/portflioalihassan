@@ -1,0 +1,67 @@
+
+
+/*============================
+  5. Organize Button Languages
+  ============================*/
+
+
+  header .langBtn {
+    width: 3.2rem;
+    height: 3.2rem;
+    border-radius: 50%;
+    justify-content: flex-start;
+  
+  }
+  
+  
+  header #dropdownMenuButton1 {
+    font-size: 1.5rem !important;
+    color: var(--subtitle) !important;
+    margin-left: -9px !important;
+  }
+  
+  header .langBtn .icon-globe1 {
+    color: var(--subtitle);
+    font-size: 27px !important;
+    margin-left: 4px !important;
+  }
+  
+  header #dropdown-menu {
+    border: 3px solid green;
+    color: var(--subtitle);
+    --bs-dropdown-min-width: 4rem !important;
+    background-color: var(--secondary);
+    box-shadow: 1px 1px 20px rgb(112, 112, 112);
+  }
+  
+   header #dropdown-itemlang {
+    color: var(--subtitle);
+    border: 1px solid gray;
+    --bs-dropdown-min-width: 4rem !important;
+  
+    background-color: var(--secondary);
+    box-shadow: 1px 1px 20px rgb(112, 112, 112);
+    justify-content: space-between !important;
+    border: 1px solid red;
+  } 
+/*   
+  header #dropdown-menu .dropdown-item {
+  
+    --bs-dropdown-min-width: 4rem !important;
+    font-size: 0.75rem;
+    width: 4rem !important;
+    color: #FFF;
+
+    background-color: var(--secondary);
+    box-shadow: 1px 1px 20px rgb(112, 112, 112);
+  
+  } */
+
+
+  header #dropdown-menu .dropdown-item:hover {
+    border: 1px solid blue;
+    --bs-dropdown-min-width: 4rem !important;
+    max-width: 3.5rem !important;
+  
+  
+  }

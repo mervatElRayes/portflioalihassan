@@ -1,0 +1,103 @@
+.testimonials-block {
+  height: 260px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+
+}
+
+.testimonials-block .carousel-inner {
+  overflow: visible;
+  margin-top: 100px;
+}
+
+.testimonials-block .carouselCaption {
+  margin-bottom: 80px;
+}
+
+.testimonials-block .carouselItem h6 {
+  color: var(--title);
+  margin-top: 15px;
+}
+
+.testimonials-block .carouselCaption .carouselH3 {
+
+  color: var(--subtitle);
+}
+
+.testimonials-block .carousel-indicators {
+  margin-bottom: -2rem !important;
+  color: var(--title);
+}
+
+.carousel-indicators [data-bs-target]{
+  background-color: var(--blue);
+}
+
+.carousel-control-next-icon,
+  .carousel-control-prev-icon{
+  background-image: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+.testimonials-block p {
+
+  width: 70%;
+  margin: auto;
+  font-size: 14px;
+  color: var(--subtitle);
+
+
+}
+
+.carouselImg {
+  border: 2px solid gray;
+  width: 60px;
+  height: 60px;
+  display: block;
+  border-radius: 50%;
+  margin: auto;
+
+
+  margin-bottom: -15px;
+}
+
+
+/*================================
+   4. Responsive Design (media query)
+   ============================== */
+
+   @media (max-width: 700px) {
+    .testimonials-block p {
+      font-size: 13px;
+      margin-bottom: -15px;
+    }
+    .testimonials-block .carouselCaption .carouselH3 {
+      font-size: 15px;
+    }
+   }
+
+/*================================
+   4. Responsive Design (media query)
+   ============================== */
+
+   @media (max-width: 250px) {
+    .testimonials-block p {
+    font-size: 10px;
+    width: 100%;
+    margin-bottom: -10px;
+    }
+
+    .testimonials-block .carouselCaption .carouselH3 {
+      font-size: 15px;
+    }
+  }
